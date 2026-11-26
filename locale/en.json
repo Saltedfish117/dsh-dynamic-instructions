@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Dynamic instructions",
+    "description": "Enable a set of instructions per session from the composer tool row and inject them into that session's system prompt. Instructions and folders are managed on the plugin page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

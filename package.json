@@ -1,0 +1,43 @@
+{
+  "name": "dsh-dynamic-instructions",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 插件：会话动态指令。在会话工具行按会话启用一组指令，注入当前会话的系统提示；指令与目录在插件详情页统一维护。",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-bundle",
+    "session",
+    "instructions"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./inject": "./lib/inject.js",
+    "./client": "./client/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "lib",
+    "client",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "engines": {
+      "dsh": "^0.2.3-alpha.2"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

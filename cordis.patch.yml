@@ -1,0 +1,13 @@
+# 会话动态指令：插入包自身的两个插件。
+#
+#   dynamic-instructions-host   给插件页与会话面板提供 /api/dynamic-instructions/* 读写接口
+#   dynamic-instructions-inject 把当前会话选中的指令注入系统提示
+#
+# 注入插件挂在根作用域（不绑定任何预设），由它按会话 id 自行判断有没有内容。
+- insert:
+    - id: dynamic-instructions-host
+      name: 'dsh-dynamic-instructions'
+      config: {}
+    - id: dynamic-instructions-inject
+      name: 'dsh-dynamic-instructions/inject'
+      config: {}
